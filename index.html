@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mentalidad Emprendedora</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0b4ea2;color:#fff;margin:0}
+.container{max-width:900px;margin:auto;padding:24px}
+.card{background:#ffffff15;padding:18px;border-radius:12px;margin:18px 0}
+textarea{width:100%;min-height:90px}
+button{padding:10px 16px;border:none;border-radius:8px;background:#fff;color:#0b4ea2;font-weight:bold;cursor:pointer}
+</style></head><body><div class="container">
+<h1>Mentalidad Emprendedora</h1>
+<p>Del diagnóstico a la acción.</p>
+<script>
+function send(label,id){
+ const t=document.getElementById(id).value;
+ const msg=encodeURIComponent(label+":\n"+t);
+ window.location.href="https://wa.me/543704097249?text="+msg;
+}
+</script>
+<div class="card"><h2>OSAR - Observador</h2><textarea id="obs"></textarea><br><button onclick="send('OSAR - Observador','obs')">Enviar al entrenador</button></div><div class="card"><h2>OSAR - Sistema</h2><textarea id="sis"></textarea><br><button onclick="send('OSAR - Sistema','sis')">Enviar al entrenador</button></div><div class="card"><h2>OSAR - Acción</h2><textarea id="acc"></textarea><br><button onclick="send('OSAR - Acción','acc')">Enviar al entrenador</button></div><div class="card"><h2>OSAR - Resultado</h2><textarea id="res"></textarea><br><button onclick="send('OSAR - Resultado','res')">Enviar al entrenador</button></div><div class="card"><h2>PHVA - Planificar</h2><textarea id="p"></textarea><br><button onclick="send('PHVA - Planificar','p')">Enviar al entrenador</button></div><div class="card"><h2>PHVA - Hacer</h2><textarea id="h"></textarea><br><button onclick="send('PHVA - Hacer','h')">Enviar al entrenador</button></div><div class="card"><h2>PHVA - Verificar</h2><textarea id="v"></textarea><br><button onclick="send('PHVA - Verificar','v')">Enviar al entrenador</button></div><div class="card"><h2>PHVA - Actuar</h2><textarea id="a"></textarea><br><button onclick="send('PHVA - Actuar','a')">Enviar al entrenador</button></div><div class="card"><h2>FODA - Fortalezas</h2><textarea id="f"></textarea><br><button onclick="send('FODA - Fortalezas','f')">Enviar al entrenador</button></div><div class="card"><h2>FODA - Debilidades</h2><textarea id="d"></textarea><br><button onclick="send('FODA - Debilidades','d')">Enviar al entrenador</button></div><div class="card"><h2>FODA - Oportunidades</h2><textarea id="o"></textarea><br><button onclick="send('FODA - Oportunidades','o')">Enviar al entrenador</button></div><div class="card"><h2>FODA - Amenazas</h2><textarea id="am"></textarea><br><button onclick="send('FODA - Amenazas','am')">Enviar al entrenador</button></div><div class="card"><h2>Fortalezas: ¿Qué hacer más, menos y distinto?</h2><textarea id="fm"></textarea><br><button onclick="send('Fortalezas: ¿Qué hacer más, menos y distinto?','fm')">Enviar al entrenador</button></div><div class="card"><h2>Debilidades: ¿Qué hacer más, menos y distinto?</h2><textarea id="dm"></textarea><br><button onclick="send('Debilidades: ¿Qué hacer más, menos y distinto?','dm')">Enviar al entrenador</button></div><div class="card" style="text-align:center">
+<a href="https://www.instagram.com/Coaching_ONT" target="_blank">
+<button style="background:#d62828;color:white">Ir al Instagram</button>
+</a></div></div></body></html>
